@@ -47,12 +47,11 @@ Alongside music technology, I develop production-facing generative AI systems—
 ## Current Focus
 
 ```text
-Generative AI     RAG, agents, structured outputs, traceable workflows
-Music AI          Source separation, transcription, pitch and tempo analysis
-Physics AI        PhysicsNeMo, circuit modeling, agent-driven experiments
-DAW tooling       Pro Tools PTSL, stem workflows, AAX, VST3, AU
-Desktop products  Flutter, C++, ONNX Runtime, macOS and Windows packaging
-Web systems       Astro, React, TypeScript, FastAPI, GitHub Pages
+On-device music AI   Separation, transcription and scoring that run locally or in the browser
+Streamer tools       Karaoke scoring, duets, battles and OBS overlays for live streams
+Physics AI           PhysicsNeMo circuit modeling and agent-driven experiments
+Daily data products  Karaoke charts, job listings and study cards refreshed by GitHub Actions
+Production GenAI     RAG and agent systems with structured, traceable outputs
 ```
 
 ## Featured Work
