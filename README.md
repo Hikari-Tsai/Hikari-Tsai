@@ -75,26 +75,26 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 ## Recent Activity
 
 <!-- GITHUB_RECENT_ACTIVITY_START -->
-- **2026-12-03** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Refreshed job data and marked several company listings as rate-limited, lowering the tracked Taiwan job counts.
-- **2026-12-03** — Updated [Hikari-Tsai/karaoke-battle](https://github.com/Hikari-Tsai/karaoke-battle): Released version 2.1.0 with battle replay and export support for including opponents, where allowed.
-- **2026-12-02** — Updated [Hikari-Tsai/karaoke-battle](https://github.com/Hikari-Tsai/karaoke-battle): Added signed gift codes and protected items data while updating CI and app audio controls for duet vocals.
-- **2026-12-02** — Updated [samoyedtopa1120-cmd/topa-homepage](https://github.com/samoyedtopa1120-cmd/topa-homepage): Added new fanart entries and translations, and fixed escaped text cleaning so notes display correctly.
-- **2026-12-02** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Updated market history and score CSVs with 2026-12-02 daily data, including new prices, benchmarks, and signal scores.
-- **2026-12-02** — Updated [Hikari-Tsai/code-portfolio](https://github.com/Hikari-Tsai/code-portfolio): Added a centralized project dataset with filterable link chips and refreshed the portfolio layout, content sourcing, and deployment checks.
+- **2026-12-04** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Refreshed job listings data, classifications, and cached LLM results with updated daily counts and AI-related job summaries.
+- **2026-12-04** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Added 2026-12-03 market data and updated price, score, and index history files with the latest daily snapshots.
+- **2026-12-03** — Updated [Hikari-Tsai/svs-video](https://github.com/Hikari-Tsai/svs-video): Added a branded README and a bundled demo project so users can preview and render example video output more easily.
+- **2026-12-03** — Updated [samoyedtopa1120-cmd/topa-homepage](https://github.com/samoyedtopa1120-cmd/topa-homepage): Added X-handle checking so fan-art credits only link active accounts and refreshed the header/layout with new merch, donate, and Instagram links.
+- **2026-12-03** — Updated [Hikari-Tsai/duet-arranger](https://github.com/Hikari-Tsai/duet-arranger): Added published experiment figures and curve exports, and updated docs with summarized evaluation results and links.
+- **2026-12-03** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Added new music metadata, rankings, and VTuber cover history entries across the dataset.
 <!-- GITHUB_RECENT_ACTIVITY_END -->
 
 <!-- GITHUB_RECENT_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-03 06:53 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-04 10:07 (UTC+8)</sub></p>
 <!-- GITHUB_RECENT_UPDATED_AT_END -->
 
 ## GitHub Activity & Achievements
 
 <!-- GITHUB_STATS_START -->
 ```text
-Public repositories    43
+Public repositories    44
 Admin private org repos 6
 Total stars             166
-Last-year activity     1028 contributions
+Last-year activity     1048 contributions
 Merged pull requests   67 public PRs
 Current achievements   Galaxy Brain, Starstruck, Pair Extraordinaire, Public Sponsor, YOLO, Pull Shark x2, Quickdraw
 Highlight              GitHub Developer Program Member
@@ -102,7 +102,7 @@ Highlight              GitHub Developer Program Member
 <!-- GITHUB_STATS_END -->
 
 <!-- GITHUB_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-03 06:53 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-04 10:07 (UTC+8)</sub></p>
 <!-- GITHUB_UPDATED_AT_END -->
 
 ## AWS Certifications
