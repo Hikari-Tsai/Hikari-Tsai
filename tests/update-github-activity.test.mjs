@@ -144,8 +144,8 @@ test("leaves live star badges beside project titles untouched and puts releases 
 
 | Project | What it does |
 | --- | --- |
-| [TrackMate](https://github.com/Hikari-Tsai/TrackMate) ${liveStars("TrackMate")} | <br>Keep this description unchanged. |
-| [Semitone](https://github.com/Hikari-Tsai/Semitone) ${liveStars("Semitone")} | <br>Keep this description unchanged too. |
+| [TrackMate](https://github.com/Hikari-Tsai/TrackMate) <br>${liveStars("TrackMate")} | <br>Keep this description unchanged. |
+| [Semitone](https://github.com/Hikari-Tsai/Semitone) <br>${liveStars("Semitone")} | <br>Keep this description unchanged too. |
 | PIE — Physics Informs Everything *(private)* | Keep this private entry unchanged. |
 
 ## Recent Activity
@@ -185,8 +185,8 @@ Highlight              Keep This Highlight
   assert.equal(result.status, 0, result.stderr);
   const output = readFileSync(readme, "utf8");
   const release = '<a href="https://github.com/Hikari-Tsai/TrackMate/releases/tag/v2.4.0"><img alt="Latest release" src="https://img.shields.io/static/v1?label=RELEASE&message=v2.4.0&color=181717&style=flat-square&logo=github&logoColor=white"></a>';
-  assert.ok(output.includes(`| [TrackMate](https://github.com/Hikari-Tsai/TrackMate) ${liveStars("TrackMate")} | ${release} <br>Keep this description unchanged. |`));
-  assert.ok(output.includes(`| [Semitone](https://github.com/Hikari-Tsai/Semitone) ${liveStars("Semitone")} | <br>Keep this description unchanged too. |`));
+  assert.ok(output.includes(`| [TrackMate](https://github.com/Hikari-Tsai/TrackMate) <br>${liveStars("TrackMate")} | ${release} <br>Keep this description unchanged. |`));
+  assert.ok(output.includes(`| [Semitone](https://github.com/Hikari-Tsai/Semitone) <br>${liveStars("Semitone")} | <br>Keep this description unchanged too. |`));
   assert.doesNotMatch(output, /img\.shields\.io\/badge\/\d+-181717/);
   assert.match(output, /PIE — Physics Informs Everything \*\(private\)\* \| Keep this private entry unchanged\./);
 });
