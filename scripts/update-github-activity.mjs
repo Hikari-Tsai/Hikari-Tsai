@@ -7,7 +7,6 @@ const README_PATH = process.env.GITHUB_ACTIVITY_README_PATH ?? "README.md";
 const GITHUB_API_URL = process.env.GITHUB_API_URL ?? "https://api.github.com";
 const OPENAI_BASE_URL = process.env.OPENAI_BASE_URL ?? "https://api.openai.com/v1";
 const OPENAI_MODEL = process.env.OPENAI_MODEL ?? "gpt-5.4-mini";
-const OCTICON_STAR_LOGO = "data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1MS43NTEgMCAwIDEtMS4wODguNzkxTDggMTIuMzQ3bC0zLjc2NiAxLjk4YS43NS43NSAwIDAgMS0xLjA4OC0uNzlsLjcyLTQuMTk0TC44MTggNi4zNzRhLjc1Ljc1IDAgMCAxIC40MTYtMS4yOGw0LjIxLS42MTFMNy4zMjcuNjY4QS43NS43NSAwIDAgMSA4IC4yNVptMCAyLjQ0NUw2LjYxNSA1LjVhLjc1Ljc1IDAgMCAxLS41NjQuNDFsLTMuMDk3LjQ1IDIuMjQgMi4xODRhLjc1Ljc1IDAgMCAxIC4yMTYuNjY0bC0uNTI4IDMuMDg0IDIuNzY5LTEuNDU2YS43NS43NSAwIDAgMSAuNjk4IDBsMi43NyAxLjQ1Ni0uNTMtMy4wODRhLjc1Ljc1IDAgMCAxIC4yMTYtLjY2NGwyLjI0LTIuMTgzLTMuMDk2LS40NWEuNzUuNzUgMCAwIDEtLjU2NC0uNDFMOCAyLjY5NFoiLz48L3N2Zz4=";
 const API_HEADERS = {
   Accept: "application/vnd.github+json",
   Authorization: `Bearer ${process.env.GITHUB_TOKEN ?? process.env.GH_TOKEN ?? ""}`,
@@ -195,11 +194,9 @@ async function fetchData(now) {
     }
   })));
   let totalStars;
-  let featuredRepoStars;
   let featuredRepoReleases;
   try {
     totalStars = 0;
-    featuredRepoStars = {};
     featuredRepoReleases = {};
     let after = null;
     do {
@@ -212,7 +209,6 @@ async function fetchData(now) {
       if (!starredRepositories) throw new Error(`Public repositories for ${USERNAME} are unavailable`);
       for (const repository of starredRepositories.nodes ?? []) {
         if (repository?.nameWithOwner && Number.isInteger(repository.stargazerCount)) {
-          featuredRepoStars[repository.nameWithOwner] = repository.stargazerCount;
           featuredRepoReleases[repository.nameWithOwner] = repository.latestRelease
             ? { tagName: repository.latestRelease.tagName, url: repository.latestRelease.url }
             : null;
@@ -226,7 +222,6 @@ async function fetchData(now) {
     } while (after);
   } catch (error) {
     totalStars = undefined;
-    featuredRepoStars = undefined;
     featuredRepoReleases = undefined;
     console.warn(`Total star count unavailable: ${error.message}`);
   }
@@ -258,7 +253,6 @@ async function fetchData(now) {
   return {
     publicRepos: user.public_repos,
     totalStars,
-    featuredRepoStars,
     featuredRepoReleases,
     adminPrivateOrgRepos,
     totalContributions: graph.data?.user?.contributionsCollection?.contributionCalendar?.totalContributions,
@@ -275,25 +269,6 @@ function replaceSection(readme, name, content) {
   const pattern = new RegExp(`${start}[\\s\\S]*?${end}`);
   if (!pattern.test(readme)) throw new Error(`Missing README markers: ${name}`);
   return readme.replace(pattern, `${start}\n${content}\n${end}`);
-}
-
-function updateFeaturedWorkStars(readme, featuredRepoStars) {
-  if (!featuredRepoStars || typeof featuredRepoStars !== "object") return readme;
-  const starsByRepo = new Map(Object.entries(featuredRepoStars).map(([repo, stars]) => [repo.toLowerCase(), stars]));
-  const pattern = /(## Featured Work\n[\s\S]*?)(?=\n## )/;
-  const section = readme.match(pattern)?.[1];
-  if (!section) throw new Error("README is missing the Featured Work section");
-  const updated = section.split("\n").map((line) => line.replace(
-    /^(\| \[[^\]]+\]\(https:\/\/github\.com\/([^/)]+\/[^/)]+)\))(?: <sub>[⭐★] \d+<\/sub>)?((?: [^|]+)? \| )(.*)$/,
-    (row, link, repo, delimiter, body) => {
-      const stars = starsByRepo.get(repo.toLowerCase());
-      if (!Number.isInteger(stars) || stars < 0) return row;
-      const content = body.replace(/^<a href="https:\/\/github\.com\/[^"]+\/stargazers"><img alt="GitHub stars" src="[^"]+"><\/a> ?/, "");
-      const badge = `<a href="https://github.com/${repo}/stargazers"><img alt="GitHub stars" src="https://img.shields.io/badge/${stars}-181717?style=flat-square&logo=${OCTICON_STAR_LOGO}"></a>`;
-      return `${link}${delimiter}${badge}${content ? ` ${content}` : ""}`;
-    },
-  )).join("\n");
-  return readme.replace(section, updated);
 }
 
 function updateFeaturedWorkReleases(readme, featuredRepoReleases) {
@@ -339,7 +314,6 @@ if (!Array.isArray(data.events)) throw new Error("Invalid events");
 const events = supplementPushEvents(data.events, data.repositories, data.repositoryCommits);
 
 let readme = await readFile(README_PATH, "utf8");
-readme = updateFeaturedWorkStars(readme, data.featuredRepoStars);
 readme = updateFeaturedWorkReleases(readme, data.featuredRepoReleases);
 const statsSection = readme.match(/<!-- GITHUB_STATS_START -->([\s\S]*?)<!-- GITHUB_STATS_END -->/)?.[1] ?? "";
 const achievements = statsSection.match(/^Current achievements\s+.*$/m)?.[0];

@@ -134,18 +134,18 @@ old timestamp
   assert.match(readFileSync(readme, "utf8"), /Total stars             13/);
 });
 
-test("updates Featured Work stars for public repositories without changing private entries", () => {
+test("leaves live Featured Work star badges untouched and keeps releases after them", () => {
   const directory = mkdtempSync(join(tmpdir(), "github-activity-featured-stars-"));
   const readme = join(directory, "README.md");
+  const liveStars = (repo) => `<a href="https://github.com/Hikari-Tsai/${repo}/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Hikari-Tsai/${repo}?style=flat-square&label=&color=181717&labelColor=181717&logo=data:image/svg%2Bxml;base64,PHN2Zz48L3N2Zz4="></a>`;
   writeFileSync(readme, `# Profile
 
 ## Featured Work
 
 | Project | What it does |
 | --- | --- |
-| [TrackMate](https://github.com/Hikari-Tsai/TrackMate) <sub>⭐ 1</sub> | Keep this description unchanged. |
-| [Semitone](https://github.com/Hikari-Tsai/Semitone) | <a href="https://github.com/Hikari-Tsai/Semitone/stargazers"><img alt="GitHub stars" src="https://img.shields.io/badge/2-181717?style=flat-square&logo=github&logoColor=white"></a> Keep this description unchanged too. |
-| [JS_Inflator](https://github.com/Hikari-Tsai/JS_Inflator) <sub>⭐ 1</sub> *(customized fork)* | Keep this fork label unchanged. |
+| [TrackMate](https://github.com/Hikari-Tsai/TrackMate) | ${liveStars("TrackMate")}<br>Keep this description unchanged. |
+| [Semitone](https://github.com/Hikari-Tsai/Semitone) | ${liveStars("Semitone")}<br>Keep this description unchanged too. |
 | PIE — Physics Informs Everything *(private)* | Keep this private entry unchanged. |
 
 ## Recent Activity
@@ -170,10 +170,9 @@ Highlight              Keep This Highlight
         publicRepos: 26,
         totalContributions: 300,
         mergedPullRequests: 42,
-        featuredRepoStars: {
-          "Hikari-Tsai/TrackMate": 12,
-          "Hikari-Tsai/Semitone": 7,
-          "Hikari-Tsai/JS_Inflator": 3,
+        featuredRepoStars: { "Hikari-Tsai/TrackMate": 12, "Hikari-Tsai/Semitone": 7 },
+        featuredRepoReleases: {
+          "Hikari-Tsai/TrackMate": { tagName: "v2.4.0", url: "https://github.com/Hikari-Tsai/TrackMate/releases/tag/v2.4.0" },
         },
         events: [],
       }),
@@ -185,18 +184,10 @@ Highlight              Keep This Highlight
 
   assert.equal(result.status, 0, result.stderr);
   const output = readFileSync(readme, "utf8");
-  assert.match(output, /\[TrackMate\]\(https:\/\/github\.com\/Hikari-Tsai\/TrackMate\) \| <a href="https:\/\/github\.com\/Hikari-Tsai\/TrackMate\/stargazers"><img alt="GitHub stars" src="[^"]+"><\/a> Keep this description unchanged\./);
-  assert.match(output, /\[Semitone\]\(https:\/\/github\.com\/Hikari-Tsai\/Semitone\) \| <a href="https:\/\/github\.com\/Hikari-Tsai\/Semitone\/stargazers"><img alt="GitHub stars" src="[^"]+"><\/a> Keep this description unchanged too\./);
-  assert.match(output, /\[JS_Inflator\]\(https:\/\/github\.com\/Hikari-Tsai\/JS_Inflator\) \*\(customized fork\)\* \| <a href="https:\/\/github\.com\/Hikari-Tsai\/JS_Inflator\/stargazers"><img alt="GitHub stars" src="[^"]+"><\/a> Keep this fork label unchanged\./);
-  const starBadges = [...output.matchAll(/<img alt="GitHub stars" src="([^"]+)">/g)].map((match) => match[1]);
-  assert.equal(starBadges.length, 3);
-  for (const source of starBadges) {
-    assert.match(source, /^https:\/\/img\.shields\.io\/badge\/\d+-181717\?style=flat-square&logo=data:image\/svg%2Bxml;base64,[A-Za-z0-9+/]+=*$/);
-    const svg = Buffer.from(source.split(",")[1], "base64").toString("utf8");
-    assert.match(svg, /<path fill="#fff" d="M8 \.25/);
-  }
-  assert.doesNotMatch(output, /logo=github&logoColor=white/);
-  assert.doesNotMatch(output, /<sub>[⭐★]/);
+  const release = '<a href="https://github.com/Hikari-Tsai/TrackMate/releases/tag/v2.4.0"><img alt="Latest release" src="https://img.shields.io/static/v1?label=RELEASE&message=v2.4.0&color=181717&style=flat-square&logo=github&logoColor=white"></a>';
+  assert.ok(output.includes(`| [TrackMate](https://github.com/Hikari-Tsai/TrackMate) | ${liveStars("TrackMate")} ${release} <br>Keep this description unchanged. |`));
+  assert.ok(output.includes(`| [Semitone](https://github.com/Hikari-Tsai/Semitone) | ${liveStars("Semitone")}<br>Keep this description unchanged too. |`));
+  assert.doesNotMatch(output, /img\.shields\.io\/badge\/\d+-181717/);
   assert.match(output, /PIE — Physics Informs Everything \*\(private\)\* \| Keep this private entry unchanged\./);
 });
 
@@ -313,7 +304,7 @@ test("sums stars from owned public non-fork repositories across pages", async (c
 
 | Project | What it does |
 | --- | --- |
-| [TrackMate](https://github.com/Hikari-Tsai/TrackMate) <sub>⭐ 1</sub> | Keep this description. |
+| [TrackMate](https://github.com/Hikari-Tsai/TrackMate) | <a href="https://github.com/Hikari-Tsai/TrackMate/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Hikari-Tsai/TrackMate?style=flat-square&label=&color=181717&labelColor=181717"></a> Keep this description. |
 
 ## Recent Activity
 
@@ -389,7 +380,7 @@ Highlight              Keep This Highlight
   assert.equal(result.status, 0, result.stderr);
   const output = readFileSync(readme, "utf8");
   assert.match(output, /Total stars             10/);
-  assert.match(output, /\[TrackMate\]\(https:\/\/github\.com\/Hikari-Tsai\/TrackMate\) \| <a href="https:\/\/github\.com\/Hikari-Tsai\/TrackMate\/stargazers"><img alt="GitHub stars" src="https:\/\/img\.shields\.io\/badge\/4-181717\?style=flat-square&logo=data:image\/svg%2Bxml;base64,[A-Za-z0-9+/]+=*"><\/a>/);
+  assert.ok(output.includes('<img alt="GitHub stars" src="https://img.shields.io/github/stars/Hikari-Tsai/TrackMate?style=flat-square&label=&color=181717&labelColor=181717"></a> <a href="https://github.com/Hikari-Tsai/TrackMate/releases/tag/v2.4.0">'));
   assert.match(output, /message=v2\.4\.0/);
   assert.match(starRequests[0].query, /latestRelease\s*\{\s*tagName\s+url\s*\}/);
   assert.deepEqual(starRequests.map(({ variables }) => variables), [
