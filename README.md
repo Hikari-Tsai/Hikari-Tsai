@@ -75,16 +75,16 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 ## Recent Activity
 
 <!-- GITHUB_RECENT_ACTIVITY_START -->
-- **2026-12-08** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated the daily job dataset, refreshed AI/non-AI classification cache entries, and recorded the latest job and LLM statistics.
-- **2026-12-08** — Updated [Hikari-Tsai/code-portfolio](https://github.com/Hikari-Tsai/code-portfolio): Updated the starred-repository counts and added a few newly tracked projects.
-- **2026-12-08** — Updated [Hikari-Tsai/svs-voicebank-release](https://github.com/Hikari-Tsai/svs-voicebank-release): Added an OpenUtau installation guide and updated voicebank docs and licensing links for clearer user setup.
-- **2026-12-08** — Updated [Hikari-Tsai/diffsinger-autopipe](https://github.com/Hikari-Tsai/diffsinger-autopipe): Added MIT licensing information and clarified the repository’s code and documentation usage terms.
-- **2026-12-08** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Updated market history, scores, and index data with new daily records through 2026-12-07.
-- **2026-12-08** — Updated [Hikari-Tsai/homepage](https://github.com/Hikari-Tsai/homepage): Improved SEO and accessibility by updating metadata, fixing image alt text, and adding iframe titles and a CSS fallback.
+- **2026-12-09** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated the job dataset and cached AI classifications to reflect new and revised Taiwan job listings.
+- **2026-12-09** — Updated [Hikari-Tsai/code-portfolio](https://github.com/Hikari-Tsai/code-portfolio): Updated several GitHub star counts in the stored profile data.
+- **2026-12-09** — Updated [Hikari-Tsai/svs-voicebank-release](https://github.com/Hikari-Tsai/svs-voicebank-release): Clarified what a voicebank is and updated the usage terms to better explain voicebank character naming and appearance.
+- **2026-12-09** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Added 2026-12-08 market, score, and index data snapshots while refreshing the underlying raw daily, margin, and T86 inputs.
+- **2026-12-08** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Added new album, BPM, and Essentia metadata plus weekly karaoke and Cashbox chart history files.
+- **2026-12-08** — Updated [Hikari-Tsai/ai-interview](https://github.com/Hikari-Tsai/ai-interview): Refreshed question metadata and reworded several answer prompts to align with the latest source commit and related references.
 <!-- GITHUB_RECENT_ACTIVITY_END -->
 
 <!-- GITHUB_RECENT_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-08 19:57 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-09 20:59 (UTC+8)</sub></p>
 <!-- GITHUB_RECENT_UPDATED_AT_END -->
 
 ## GitHub Activity & Achievements
@@ -93,8 +93,8 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 ```text
 Public repositories    46
 Admin private org repos 6
-Total stars             193
-Last-year activity     1083 contributions
+Total stars             200
+Last-year activity     1089 contributions
 Merged pull requests   67 public PRs
 Current achievements   Galaxy Brain, Starstruck, Pair Extraordinaire, Public Sponsor, YOLO, Pull Shark x2, Quickdraw
 Highlight              GitHub Developer Program Member
@@ -102,7 +102,7 @@ Highlight              GitHub Developer Program Member
 <!-- GITHUB_STATS_END -->
 
 <!-- GITHUB_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-08 19:57 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-09 20:59 (UTC+8)</sub></p>
 <!-- GITHUB_UPDATED_AT_END -->
 
 ## AWS Certifications
