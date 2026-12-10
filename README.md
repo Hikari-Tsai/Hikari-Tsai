@@ -75,26 +75,26 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 ## Recent Activity
 
 <!-- GITHUB_RECENT_ACTIVITY_START -->
-- **2026-12-09** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated the job dataset and cached AI classifications to reflect new and revised Taiwan job listings.
-- **2026-12-09** — Updated [Hikari-Tsai/code-portfolio](https://github.com/Hikari-Tsai/code-portfolio): Updated several GitHub star counts in the stored profile data.
-- **2026-12-09** — Updated [Hikari-Tsai/svs-voicebank-release](https://github.com/Hikari-Tsai/svs-voicebank-release): Clarified what a voicebank is and updated the usage terms to better explain voicebank character naming and appearance.
-- **2026-12-09** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Added 2026-12-08 market, score, and index data snapshots while refreshing the underlying raw daily, margin, and T86 inputs.
-- **2026-12-08** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Added new album, BPM, and Essentia metadata plus weekly karaoke and Cashbox chart history files.
-- **2026-12-08** — Updated [Hikari-Tsai/ai-interview](https://github.com/Hikari-Tsai/ai-interview): Refreshed question metadata and reworded several answer prompts to align with the latest source commit and related references.
+- **2026-12-10** — Updated [Hikari-Tsai/open-voicebank-feedback](https://github.com/Hikari-Tsai/open-voicebank-feedback): Corrected the Vocoder description to say it decodes spectrograms into singing and uses a shared decoder.
+- **2026-12-10** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated job listings, AI classification cache, and daily stats with the latest crawl results and added analyzed job records.
+- **2026-12-10** — Updated [Hikari-Tsai/code-portfolio](https://github.com/Hikari-Tsai/code-portfolio): Updated starred project counts in the user’s GitHub stars data.
+- **2026-12-10** — Updated [Hikari-Tsai/svs-voicebank-release](https://github.com/Hikari-Tsai/svs-voicebank-release): Removed an outdated note about filling voicebank details before syncing the terms template.
+- **2026-12-10** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Updated event data to reflect new raw state information.
+- **2026-12-10** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Refreshed karaoke charts and metadata, adding new daily rankings and newly matched songs while updating fetched timestamps.
 <!-- GITHUB_RECENT_ACTIVITY_END -->
 
 <!-- GITHUB_RECENT_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-09 20:59 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-10 23:30 (UTC+8)</sub></p>
 <!-- GITHUB_RECENT_UPDATED_AT_END -->
 
 ## GitHub Activity & Achievements
 
 <!-- GITHUB_STATS_START -->
 ```text
-Public repositories    46
+Public repositories    47
 Admin private org repos 6
 Total stars             200
-Last-year activity     1089 contributions
+Last-year activity     1135 contributions
 Merged pull requests   67 public PRs
 Current achievements   Galaxy Brain, Starstruck, Pair Extraordinaire, Public Sponsor, YOLO, Pull Shark x2, Quickdraw
 Highlight              GitHub Developer Program Member
@@ -102,7 +102,7 @@ Highlight              GitHub Developer Program Member
 <!-- GITHUB_STATS_END -->
 
 <!-- GITHUB_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-09 20:59 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-10 23:30 (UTC+8)</sub></p>
 <!-- GITHUB_UPDATED_AT_END -->
 
 ## AWS Certifications
