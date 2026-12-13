@@ -75,16 +75,16 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 ## Recent Activity
 
 <!-- GITHUB_RECENT_ACTIVITY_START -->
-- **2026-12-12** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated the job data and history files to reflect newer Taiwan and AI job counts.
-- **2026-12-12** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Added 2026-12-11 market data, scores, and index updates while replacing older raw snapshots.
-- **2026-12-12** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Added music metadata and daily/weekly ranking snapshots for karaoke, KKBOX, and VTuber covers feeds.
-- **2026-12-12** — Updated [Hikari-Tsai/ai-interview](https://github.com/Hikari-Tsai/ai-interview): Refreshed interview Q&A metadata and source checks, tightening prompts around KV cache, RLHF, DPO, RLVR, MLA, and ASR evaluation.
-- **2026-12-11** — Updated [Hikari-Tsai/code-portfolio](https://github.com/Hikari-Tsai/code-portfolio): Renamed an Open Voicebank entry in the stars data to reflect the feedback project.
-- **2026-12-11** — Updated [Hikari-Tsai/open-voicebank-feedback](https://github.com/Hikari-Tsai/open-voicebank-feedback): Launched a new public site for the voicebank project, with separate signup and upload pages plus branding and updated styling.
+- **2026-12-13** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated job statistics and deduplication data to reflect newly classified AI listings.
+- **2026-12-13** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Updated track metadata and added new daily chart and VTuber cover history entries, including fresh song matches and audio analysis data.
+- **2026-12-13** — Updated [Hikari-Tsai/ai-interview](https://github.com/Hikari-Tsai/ai-interview): Updated interview QA entries and refreshed source links for several answers, including new coverage on model collapse.
+- **2026-12-12** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Added 2026-12-11 market history, scores, and index data for the latest trading day.
+- **2026-12-12** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated job data and cached AI classifications after a new scrape, including rate-limit handling changes and fresh daily summary stats.
+- **2026-12-11** — Updated [Hikari-Tsai/code-portfolio](https://github.com/Hikari-Tsai/code-portfolio): Renamed the open-voicebank star entry to open-voicebank-feedback in the GitHub stars data.
 <!-- GITHUB_RECENT_ACTIVITY_END -->
 
 <!-- GITHUB_RECENT_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-12 23:43 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-13 22:36 (UTC+8)</sub></p>
 <!-- GITHUB_RECENT_UPDATED_AT_END -->
 
 ## GitHub Activity & Achievements
@@ -94,7 +94,7 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 Public repositories    47
 Admin private org repos 6
 Total stars             200
-Last-year activity     1177 contributions
+Last-year activity     1179 contributions
 Merged pull requests   67 public PRs
 Current achievements   Galaxy Brain, Starstruck, Pair Extraordinaire, Public Sponsor, YOLO, Pull Shark x2, Quickdraw
 Highlight              GitHub Developer Program Member
@@ -102,7 +102,7 @@ Highlight              GitHub Developer Program Member
 <!-- GITHUB_STATS_END -->
 
 <!-- GITHUB_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-12 23:43 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-13 22:36 (UTC+8)</sub></p>
 <!-- GITHUB_UPDATED_AT_END -->
 
 ## AWS Certifications
