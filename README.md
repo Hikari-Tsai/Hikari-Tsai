@@ -75,16 +75,16 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 ## Recent Activity
 
 <!-- GITHUB_RECENT_ACTIVITY_START -->
-- **2026-12-14** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Updated several music ranking datasets and refreshed their fetch timestamps with new scoring data.
-- **2026-12-14** — Updated [Hikari-Tsai/karaoke-battle](https://github.com/Hikari-Tsai/karaoke-battle): Released version 2.2.0 with a new manual lyric sheet mode for pasting and scrolling unsynced lyrics during singing.
-- **2026-12-14** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Refreshed job data and LLM classifications, updating today’s stats and cached AI job summaries.
-- **2026-12-14** — Updated [Hikari-Tsai/homepage](https://github.com/Hikari-Tsai/homepage): Added a new portfolio entry for a cover song with YouTube, credits, and recording details.
-- **2026-12-14** — Updated [Hikari-Tsai/ai-interview](https://github.com/Hikari-Tsai/ai-interview): Refreshed several source snapshots and updated two answer entries to improve voice AI and FP8 training evaluation guidance.
-- **2026-12-13** — Updated [samoyedtopa1120-cmd/topa-homepage](https://github.com/samoyedtopa1120-cmd/topa-homepage): Added localized timeline video links and made them open in the shared video dialog with new styling.
+- **2026-12-15** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Refreshed job counts and cached classifications for the latest Taiwan and AI job data.
+- **2026-12-15** — Updated [Hikari-Tsai/code-portfolio](https://github.com/Hikari-Tsai/code-portfolio): Updated a starred-project count in the GitHub stars data.
+- **2026-12-15** — Updated [Hikari-Tsai/karaoke-battle](https://github.com/Hikari-Tsai/karaoke-battle): Fixed mouse-wheel handling so the lyrics sheet scrolled independently without zooming the piano roll underneath.
+- **2026-12-15** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Updated karaoke and music metadata with new songs, vocal ranges, BPMs, cover links, and refreshed chart rankings.
+- **2026-12-15** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Updated market history, scores, and index data with new 2026-12-14 daily records and refreshed raw snapshots.
+- **2026-12-15** — Updated [Hikari-Tsai/homepage](https://github.com/Hikari-Tsai/homepage): Updated the work cards’ metadata layout to use wrapped inline icons and cleaner author/date spacing.
 <!-- GITHUB_RECENT_ACTIVITY_END -->
 
 <!-- GITHUB_RECENT_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-14 23:54 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-16 04:28 (UTC+8)</sub></p>
 <!-- GITHUB_RECENT_UPDATED_AT_END -->
 
 ## GitHub Activity & Achievements
@@ -93,8 +93,8 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 ```text
 Public repositories    47
 Admin private org repos 6
-Total stars             200
-Last-year activity     1187 contributions
+Total stars             201
+Last-year activity     1217 contributions
 Merged pull requests   67 public PRs
 Current achievements   Galaxy Brain, Starstruck, Pair Extraordinaire, Public Sponsor, YOLO, Pull Shark x2, Quickdraw
 Highlight              GitHub Developer Program Member
@@ -102,7 +102,7 @@ Highlight              GitHub Developer Program Member
 <!-- GITHUB_STATS_END -->
 
 <!-- GITHUB_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-14 23:54 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-16 04:28 (UTC+8)</sub></p>
 <!-- GITHUB_UPDATED_AT_END -->
 
 ## AWS Certifications
