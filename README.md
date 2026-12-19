@@ -75,16 +75,16 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 ## Recent Activity
 
 <!-- GITHUB_RECENT_ACTIVITY_START -->
-- **2026-12-18** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated job counts and added new AI job classification cache entries to refresh the daily dataset.
-- **2026-12-18** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Refreshed karaoke and VTuber rankings, added new cover history, and updated song/track metadata plus availability checks.
-- **2026-12-18** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Updated market history with 2026-12-17 prices, scores, and index data, and added the new listed stock name.
-- **2026-12-17** — Updated [Hikari-Tsai/ai-interview](https://github.com/Hikari-Tsai/ai-interview): Refreshed and published several AI interview Q&As while updating source checks for model, decoding, and retrieval references.
-- **2026-12-17** — Pushed updates to [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career).
-- **2026-12-16** — Updated [samoyedtopa1120-cmd/topa-homepage](https://github.com/samoyedtopa1120-cmd/topa-homepage): Added a new Sports Day link and made timeline thumbnails open the same video in the dialog.
+- **2026-12-19** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated job data, history, and AI cache with newly classified listings and refreshed daily stats.
+- **2026-12-19** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Updated market history, scores, and index data with new 2026-12-18 records and added three newly tracked stock names.
+- **2026-12-18** — Updated [Hikari-Tsai/ai-interview](https://github.com/Hikari-Tsai/ai-interview): Refreshed article metadata checks and marked two sources as failed after 403 errors.
+- **2026-12-18** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Updated the site’s iTunes trial-audio disclaimers and credits to clarify analysis uses and add Apple terms warnings.
+- **2026-12-17** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated the job data snapshot and history with the latest crawl, including rate-limit failures and refreshed counts.
+- **2026-12-16** — Updated [samoyedtopa1120-cmd/topa-homepage](https://github.com/samoyedtopa1120-cmd/topa-homepage): Added a Sports Day link and made timeline entries open video thumbnails in the same dialog.
 <!-- GITHUB_RECENT_ACTIVITY_END -->
 
 <!-- GITHUB_RECENT_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-18 14:50 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-19 14:33 (UTC+8)</sub></p>
 <!-- GITHUB_RECENT_UPDATED_AT_END -->
 
 ## GitHub Activity & Achievements
@@ -94,7 +94,7 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 Public repositories    47
 Admin private org repos 6
 Total stars             201
-Last-year activity     1229 contributions
+Last-year activity     1230 contributions
 Merged pull requests   67 public PRs
 Current achievements   Galaxy Brain, Starstruck, Pair Extraordinaire, Public Sponsor, YOLO, Pull Shark x2, Quickdraw
 Highlight              GitHub Developer Program Member
@@ -102,7 +102,7 @@ Highlight              GitHub Developer Program Member
 <!-- GITHUB_STATS_END -->
 
 <!-- GITHUB_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-18 14:50 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-19 14:33 (UTC+8)</sub></p>
 <!-- GITHUB_UPDATED_AT_END -->
 
 ## AWS Certifications
