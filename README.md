@@ -75,16 +75,16 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 ## Recent Activity
 
 <!-- GITHUB_RECENT_ACTIVITY_START -->
-- **2026-12-23** — Updated [Hikari-Tsai/homepage](https://github.com/Hikari-Tsai/homepage): Updated the site branding with new favicon assets and refreshed header/footer logo styling for a cleaner identity display.
-- **2026-12-23** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated the job dataset and cache to add new listings and refresh daily job and LLM statistics.
-- **2026-12-23** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Updated market history with 2026-12-22 prices, scores, index data, and raw daily, margin, and event snapshots.
-- **2026-12-23** — Updated [Hikari-Tsai/diffsinger-autopipe](https://github.com/Hikari-Tsai/diffsinger-autopipe): Added a branded logo and updated the README to display it.
-- **2026-12-23** — Updated [Hikari-Tsai/svs-voicebank-release](https://github.com/Hikari-Tsai/svs-voicebank-release): Updated the README branding with a new logo and added the logo SVG asset.
-- **2026-12-23** — Updated [Hikari-Tsai/Semitone](https://github.com/Hikari-Tsai/Semitone): Added the app logo to the page and favicon to strengthen Semitone’s branding.
+- **2026-12-24** — Updated [Hikari-Tsai/homepage](https://github.com/Hikari-Tsai/homepage): Added type-aware, shared-playlist syncing for new public YouTube works and documented the new shared_playlist flag.
+- **2026-12-24** — Updated [Hikari-Tsai/karaoke-battle](https://github.com/Hikari-Tsai/karaoke-battle): Improved Japanese lyric AI alignment by using readings for note counts and preventing lines from spanning long instrumental gaps.
+- **2026-12-24** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated job data and AI classification cache with new listings and summary stats.
+- **2026-12-24** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Added 2026-12-23 market data and refreshed daily scores, price history, and index levels.
+- **2026-12-23** — Updated [Hikari-Tsai/ai-interview](https://github.com/Hikari-Tsai/ai-interview): Refreshed several interview Q&A records to a newer source commit and regenerated answer content with updated wording and metadata.
+- **2026-12-23** — Updated [Hikari-Tsai/homepage](https://github.com/Hikari-Tsai/homepage): Added new site branding icons and updated the homepage to use richer favicon and logo styling.
 <!-- GITHUB_RECENT_ACTIVITY_END -->
 
 <!-- GITHUB_RECENT_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-23 15:26 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-24 15:33 (UTC+8)</sub></p>
 <!-- GITHUB_RECENT_UPDATED_AT_END -->
 
 ## GitHub Activity & Achievements
@@ -94,7 +94,7 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 Public repositories    47
 Admin private org repos 6
 Total stars             203
-Last-year activity     1259 contributions
+Last-year activity     1263 contributions
 Merged pull requests   67 public PRs
 Current achievements   Galaxy Brain, Starstruck, Pair Extraordinaire, Public Sponsor, YOLO, Pull Shark x2, Quickdraw
 Highlight              GitHub Developer Program Member
@@ -102,7 +102,7 @@ Highlight              GitHub Developer Program Member
 <!-- GITHUB_STATS_END -->
 
 <!-- GITHUB_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-23 15:26 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-24 15:33 (UTC+8)</sub></p>
 <!-- GITHUB_UPDATED_AT_END -->
 
 ## AWS Certifications
