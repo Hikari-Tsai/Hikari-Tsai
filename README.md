@@ -75,16 +75,16 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 ## Recent Activity
 
 <!-- GITHUB_RECENT_ACTIVITY_START -->
-- **2026-12-25** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated job listings and AI classification data, adding new analyzed roles and refreshed daily stats.
-- **2026-12-25** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Added 2026-12-24 market data and updated price, score, index, and raw feed snapshots.
-- **2026-12-25** — Updated [Hikari-Tsai/homepage](https://github.com/Hikari-Tsai/homepage): Added a new cover work entry with YouTube, authors, roles, and studio notes.
-- **2026-12-24** — Updated [samoyedtopa1120-cmd/topa-store](https://github.com/samoyedtopa1120-cmd/topa-store): Added To-sign prompts, donation-only orders, and improved limit display and UI behavior across the store flow.
-- **2026-12-24** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Added new song metadata and analysis entries, plus fresh daily karaoke and VTuber ranking snapshots.
-- **2026-12-24** — Updated [Hikari-Tsai/ai-interview](https://github.com/Hikari-Tsai/ai-interview): Refreshed several answer entries and marked outdated ones stale to align the generated content with the latest source references.
+- **2026-12-26** — Updated [Hikari-Tsai/homepage](https://github.com/Hikari-Tsai/homepage): Added Spotify track caching and updated song stats to count album and playlist tracks accurately.
+- **2026-12-26** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated the job dataset and cache to add a new AI-adjacent listing and refresh the daily job and LLM tracking stats.
+- **2026-12-26** — Updated [Hikari-Tsai/code-portfolio](https://github.com/Hikari-Tsai/code-portfolio): Updated the GitHub stars data to reflect one more star on karaoke-battle.
+- **2026-12-26** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Added a new daily raw state snapshot file.
+- **2026-12-26** — Updated [samoyedtopa1120-cmd/topa-store](https://github.com/samoyedtopa1120-cmd/topa-store): Added donation round-up support and clarified product descriptions with multiline itemized details in the store UI and data.
+- **2026-12-25** — Updated [Hikari-Tsai/homepage](https://github.com/Hikari-Tsai/homepage): Added a new original work entry with YouTube, credits, and production notes to the works list.
 <!-- GITHUB_RECENT_ACTIVITY_END -->
 
 <!-- GITHUB_RECENT_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-25 15:47 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-26 15:27 (UTC+8)</sub></p>
 <!-- GITHUB_RECENT_UPDATED_AT_END -->
 
 ## GitHub Activity & Achievements
@@ -94,7 +94,7 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 Public repositories    47
 Admin private org repos 6
 Total stars             204
-Last-year activity     1266 contributions
+Last-year activity     1269 contributions
 Merged pull requests   67 public PRs
 Current achievements   Galaxy Brain, Starstruck, Pair Extraordinaire, Public Sponsor, YOLO, Pull Shark x2, Quickdraw
 Highlight              GitHub Developer Program Member
@@ -102,7 +102,7 @@ Highlight              GitHub Developer Program Member
 <!-- GITHUB_STATS_END -->
 
 <!-- GITHUB_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-25 15:47 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-26 15:27 (UTC+8)</sub></p>
 <!-- GITHUB_UPDATED_AT_END -->
 
 ## AWS Certifications
