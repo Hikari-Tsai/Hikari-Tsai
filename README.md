@@ -75,16 +75,16 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 ## Recent Activity
 
 <!-- GITHUB_RECENT_ACTIVITY_START -->
-- **2026-12-29** — Published [colamoon-zh-normal-v2](https://github.com/Hikari-Tsai/svs-voicebank-release/releases/tag/colamoon-zh-normal-v2) in [Hikari-Tsai/svs-voicebank-release](https://github.com/Hikari-Tsai/svs-voicebank-release).
-- **2026-12-29** — Updated [Hikari-Tsai/open-voicebank-feedback](https://github.com/Hikari-Tsai/open-voicebank-feedback): Updated the site and forms to rebrand the project as a free voicebank initiative and clarify usage terms.
-- **2026-12-29** — Published [luoying-ja-normal-v1](https://github.com/Hikari-Tsai/svs-voicebank-release/releases/tag/luoying-ja-normal-v1) in [Hikari-Tsai/svs-voicebank-release](https://github.com/Hikari-Tsai/svs-voicebank-release).
-- **2026-12-29** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated the daily job dataset and refreshed LLM classification cache entries with the latest Taiwan AI job counts.
-- **2026-12-29** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Added late-December market data and refreshed price, score, and index history files for the latest trading day.
-- **2026-12-28** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Added new song metadata, audio analysis, and karaoke ranking snapshots for several tracks and dates.
+- **2026-12-30** — Updated [Hikari-Tsai/svs-voicebank-release](https://github.com/Hikari-Tsai/svs-voicebank-release): Added optional OpenUtau-rendered demo clips to the site and release workflow for voicebanks.
+- **2026-12-30** — Published [luoying-ja-normal-v1.1](https://github.com/Hikari-Tsai/svs-voicebank-release/releases/tag/luoying-ja-normal-v1.1) in [Hikari-Tsai/svs-voicebank-release](https://github.com/Hikari-Tsai/svs-voicebank-release).
+- **2026-12-30** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Refreshed job data and LLM classifications, updating the activity stats and cache for newly processed listings.
+- **2026-12-30** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Updated market history, scores, and index data with 2026-12-29 daily records and refreshed raw snapshots.
+- **2026-12-29** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Updated music metadata and chart history data with new tracks, audio features, and weekly karaoke rankings.
+- **2026-12-29** — Updated [Hikari-Tsai/open-voicebank-feedback](https://github.com/Hikari-Tsai/open-voicebank-feedback): Renamed the project pages from open-source to free voicebank wording and updated the signup/upload consent text accordingly.
 <!-- GITHUB_RECENT_ACTIVITY_END -->
 
 <!-- GITHUB_RECENT_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-29 16:30 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-30 16:04 (UTC+8)</sub></p>
 <!-- GITHUB_RECENT_UPDATED_AT_END -->
 
 ## GitHub Activity & Achievements
@@ -93,8 +93,8 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 ```text
 Public repositories    47
 Admin private org repos 6
-Total stars             205
-Last-year activity     1339 contributions
+Total stars             206
+Last-year activity     1348 contributions
 Merged pull requests   67 public PRs
 Current achievements   Galaxy Brain, Starstruck, Pair Extraordinaire, Public Sponsor, YOLO, Pull Shark x2, Quickdraw
 Highlight              GitHub Developer Program Member
@@ -102,7 +102,7 @@ Highlight              GitHub Developer Program Member
 <!-- GITHUB_STATS_END -->
 
 <!-- GITHUB_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2026-12-29 16:30 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2026-12-30 16:04 (UTC+8)</sub></p>
 <!-- GITHUB_UPDATED_AT_END -->
 
 ## AWS Certifications
