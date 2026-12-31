@@ -160,9 +160,10 @@ Highlight              GitHub Developer Program Member
   <tr>
     <td align="right" colspan="4">
 <details>
-<summary align="right"><strong>Show 49 more badges</strong></summary>
+<summary align="right"><strong>Show 50 more badges</strong></summary>
 <br>
 <p align="center">
+  <a href="https://leetcode.com/u/Hikari-Tsai/"><img src="https://leetcode.com/static/images/badges/dcc-2026-12.png" alt="Dec LeetCoding Challenge" title="Dec LeetCoding Challenge" width="90"></a>
   <a href="https://leetcode.com/u/Hikari-Tsai/"><img src="https://leetcode.com/static/images/badges/dcc-2026-11.png" alt="Nov LeetCoding Challenge" title="Nov LeetCoding Challenge" width="90"></a>
   <a href="https://leetcode.com/u/Hikari-Tsai/"><img src="https://assets.leetcode.com/static_assets/others/100_1080_1080.png" alt="100 Days Badge 2026" title="100 Days Badge 2026" width="90"></a>
   <a href="https://leetcode.com/u/Hikari-Tsai/"><img src="https://leetcode.com/static/images/badges/dcc-2026-10.png" alt="Oct LeetCoding Challenge" title="Oct LeetCoding Challenge" width="90"></a>
