@@ -75,16 +75,16 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 ## Recent Activity
 
 <!-- GITHUB_RECENT_ACTIVITY_START -->
+- **2027-01-02** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated job data and LLM classification stats, adding a new AI-related listing and refreshing cached categorization.
+- **2027-01-02** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Added a new daily raw state snapshot file for January 1, 2027.
+- **2027-01-02** — Updated [Hikari-Tsai/svs-voicebank-release](https://github.com/Hikari-Tsai/svs-voicebank-release): Updated voicebank metadata, credits, and docs to mark Topa as official and add Yuyue v1.1 with website links.
 - **2027-01-01** — Published [yuyue-zh-normal-v1](https://github.com/Hikari-Tsai/svs-voicebank-release/releases/tag/yuyue-zh-normal-v1) in [Hikari-Tsai/svs-voicebank-release](https://github.com/Hikari-Tsai/svs-voicebank-release).
-- **2027-01-01** — Updated [Hikari-Tsai/svs-voicebank-release](https://github.com/Hikari-Tsai/svs-voicebank-release): Published Yuyue v1 with download links, release metadata, and docs updates, and adjusted Topa's singer name.
-- **2027-01-01** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated job data and cached classifications to reflect the latest Taiwan/AI listings and refreshed LLM analysis results.
-- **2027-01-01** — Updated [Hikari-Tsai/qlib-tw](https://github.com/Hikari-Tsai/qlib-tw): Updated market history, scores, and index data with the latest 2026-12-31 daily files and related raw event snapshots.
-- **2027-01-01** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Refreshed song metadata and chart snapshots with new track matches, BPM/range analysis, and updated site fetch timestamps.
-- **2026-12-31** — Updated [Hikari-Tsai/homepage](https://github.com/Hikari-Tsai/homepage): Added a website link and localized label to the GitHub project card, with layout tweaks to fit both buttons side by side.
+- **2027-01-01** — Updated [Hikari-Tsai/ai-career](https://github.com/Hikari-Tsai/ai-career): Updated job-scraping data with fresh counts, recovered several rate-limited sources, and added a new daily history entry.
+- **2027-01-01** — Updated [Hikari-Tsai/ktv-charts](https://github.com/Hikari-Tsai/ktv-charts): Added a Taiwan-based Holiday fetch fallback that skips unreachable charts and keeps recent data fresh.
 <!-- GITHUB_RECENT_ACTIVITY_END -->
 
 <!-- GITHUB_RECENT_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2027-01-01 16:36 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2027-01-02 15:55 (UTC+8)</sub></p>
 <!-- GITHUB_RECENT_UPDATED_AT_END -->
 
 ## GitHub Activity & Achievements
@@ -94,7 +94,7 @@ Production GenAI     RAG and agent systems with structured, traceable outputs
 Public repositories    47
 Admin private org repos 6
 Total stars             206
-Last-year activity     1366 contributions
+Last-year activity     1369 contributions
 Merged pull requests   67 public PRs
 Current achievements   Galaxy Brain, Starstruck, Pair Extraordinaire, Public Sponsor, YOLO, Pull Shark x2, Quickdraw
 Highlight              GitHub Developer Program Member
@@ -102,7 +102,7 @@ Highlight              GitHub Developer Program Member
 <!-- GITHUB_STATS_END -->
 
 <!-- GITHUB_UPDATED_AT_START -->
-<p align="right"><sub>Last updated: 2027-01-01 16:36 (UTC+8)</sub></p>
+<p align="right"><sub>Last updated: 2027-01-02 15:55 (UTC+8)</sub></p>
 <!-- GITHUB_UPDATED_AT_END -->
 
 ## AWS Certifications
